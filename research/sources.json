@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "Atelier Cuit",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-21:00",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "12:00-13:30, 18:00-21:30",
+      "水曜日の営業時間": "12:00-13:30, 18:00-21:30",
+      "木曜日の営業時間": "12:00-13:30, 18:00-21:30",
+      "金曜日の営業時間": "12:00-13:30, 18:00-21:30",
+      "土曜日の営業時間": "12:00-13:30, 18:00-21:30"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=17015094421883880480"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=17015094421883880480",
+    "https://akr6054044770.owst.jp/",
+    "https://www.hotpepper.jp/strJ001154616/"
+  ],
+  "photoSource": {
+    "folder": "16qqOh4IJALHnmlx0EXrapiTp1ZqZDeqQ",
+    "hero": {
+      "driveId": "19q7CvBJQjLPK1Svdmv2BAb7FeV5zsX-a",
+      "title": "IMG_3665.PNG",
+      "width": 1179,
+      "height": 1215
+    },
+    "detail": {
+      "driveId": "1k-z-xT4y8o12jlSQWF4njHeqBuym1KDw",
+      "title": "IMG_3661.PNG",
+      "width": 1179,
+      "height": 1248
+    }
+  },
+  "omissions": [
+    "公式掲載価格は税条件の明記不足につき料理金額を固定掲載せず。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
